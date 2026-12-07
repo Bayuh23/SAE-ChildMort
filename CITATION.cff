@@ -3,6 +3,7 @@ message: "If you use this software, please cite it as below."
 type: software
 title: "SAE-ChildMort: an open R workflow for 5-km annual covariates, births, population denominators and child mortality estimates and forecasts"
 version: 1.0.0
+doi: 10.5281/zenodo.24953517
 date-released: 2026-12-08
 license: MIT
 repository-code: "https://github.com/Bayuh23/SAE-ChildMort"
@@ -11,7 +12,7 @@ authors:
     given-names: Bayuh Asmamaw
     email: bayuhasmamaw@gmail.com
     orcid: "https://orcid.org/0000-0002-7810-2774"
-    affiliation: "Wollo University, Ethiopia; Research Center for Inclusive Development in Africa (RIDA)"
+    affiliation: "Research Center for Inclusive Development in Africa (RIDA); Wollo University, Ethiopia"
 keywords:
   - small area estimation
   - child mortality
