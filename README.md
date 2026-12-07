@@ -1,10 +1,12 @@
 # SAE-ChildMort: 5-km annual covariates, births, population denominators and child mortality estimates and forecasts in R
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24953517.svg)](https://doi.org/10.5281/zenodo.24953517)
+
 **Version:** 1.0.0  
 **Author:** Bayuh Asmamaw Hailu, Research Center for Inclusive Development in Africa (RIDA) and Wollo University, Ethiopia  
 **ORCID:** [0000-0002-7810-2774](https://orcid.org/0000-0002-7810-2774) · **E-mail:** bayuhasmamaw@gmail.com · **GitHub:** [Bayuh23](https://github.com/Bayuh23)  
 **Licence:** MIT (code), see `LICENSE`  
-**Software DOI:** `10.5281/zenodo.XXXXXXXX` *(add after publication)*
+**Software DOI:** [10.5281/zenodo.24953517](https://doi.org/10.5281/zenodo.24953517)
 
 ---
 
@@ -227,7 +229,7 @@ Full details are in the data descriptors and the methods paper (section 10).
 
 ## 11. How to cite
 
-> Hailu BA (2026). *SAE-ChildMort: an open R workflow for 5-km annual covariates, births, population denominators and child mortality estimates and forecasts* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXXX
+> Hailu BA (2026). *SAE-ChildMort: an open R workflow for 5-km annual covariates, births, population denominators and child mortality estimates and forecasts* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24953517
 
 Please also cite the data records you use (section 9) and the original data sources (section 5.2).
 
@@ -244,7 +246,7 @@ Please also cite the data records you use (section 9) and the original data sour
 | | |
 | --- | --- |
 | Current code version | v1.0.0 |
-| Permanent link to code | https://doi.org/10.5281/zenodo.XXXXXXXX |
+| Permanent link to code | https://doi.org/10.5281/zenodo.24953517 |
 | Code repository | https://github.com/Bayuh23/SAE-ChildMort |
 | Legal code licence | MIT |
 | Code versioning system | git |
@@ -256,3 +258,4 @@ Please also cite the data records you use (section 9) and the original data sour
 ## Contact
 
 Questions and bug reports are welcome by e-mail or as GitHub issues.
+
