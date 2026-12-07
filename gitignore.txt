@@ -1,0 +1,19 @@
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Data that must never be shared (DHS, GBD) and large outputs
+*.rds
+*.RData
+*.rda
+*.dta
+*.sav
+*.csv
+*.tif
+*.zip
+*.xlsx
+mortality_outputs/
+GBD/
+DHS/
